@@ -83,10 +83,6 @@ a:focus-visible {
   padding: var(--spacing-xs);
 }
 
-p {
-  white-space: pre-wrap;
-}
-
 .nav-list {
   padding: 10px;
 }
