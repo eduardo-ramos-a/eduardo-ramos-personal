@@ -1,24 +1,15 @@
-import { posts } from "../data/posts.js";
-
 const entriesSection = document.getElementById("entries");
 
-function createEntryInSection() {
-  const articleElement = document.createElement("article");
-  entriesSection.appendChild(articleElement);
+function addTheEntry(posts) {
+  entriesSection.innerHTML = panelHTML(posts);
 }
 
-function addTheEntry() {
-  entriesSection.innerHTML = panelHTML;
-}
-
-const panelHTML = `
-  ${posts
-    .map(
-      (tag) => `
-  ${tag.items
+const panelHTML = (lista) =>
+  lista
     .toReversed()
     .map(
-      (item) => `
+      (item) =>
+        `   
       <article class="article-container">
       <h4 class="post-title">${item.title}</h4>
       <p class="article-filling">${item.note}</p>
@@ -26,12 +17,6 @@ const panelHTML = `
       </article>
   `,
     )
-    .join("")}
-`,
-    )
-    .join("")}
-  `;
+    .join("");
 
-export { createEntryInSection };
-
-addTheEntry();
+export { addTheEntry };

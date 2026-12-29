@@ -1,28 +1,21 @@
-import { createEntryInSection } from "./utils/postPublisher.js";
+import { posts } from "./data/posts.js";
+import { addTheEntry } from "./utils/postPublisher.js";
 
-// const entriesSection = document.getElementById("entries");
+const tagsContainer = document.querySelector(".tags-container");
+const allPosts = posts[0].items;
+tagsContainer.addEventListener("click", (event) => {
+  let selectedTag = event.target.dataset.tag;
 
-// function createEntryInSection() {
-//   const articleElement = document.createElement("article");
-//   entriesSection.appendChild(articleElement);
-// }
+  if (!selectedTag) return;
 
-// function addTheEntry() {
-//   entriesSection.innerHTML = fillArticle;
+  if (selectedTag === "all") {
+    return addTheEntry(allPosts);
+  }
 
-//   const entry = createEntryInSection();
-//   entriesSection.insertAdjacentElement("beforeend", entry);
-// }
+  let filteredPostsByTags = allPosts.filter((item) =>
+    item.tags.includes(selectedTag),
+  );
+  addTheEntry(filteredPostsByTags);
+});
 
-// const dateOfPost = new Date();
-// dateOfPost.toISOString().split("T")[0];
-
-// const fillArticle = `
-//     <p class="date">${dateOfPost}</p>
-//     <h4>Title</h4>
-//     <p class="article-filling">Hola mundo!</p>
-
-// `;
-
-// addTheEntry();
-createEntryInSection();
+addTheEntry(allPosts);
