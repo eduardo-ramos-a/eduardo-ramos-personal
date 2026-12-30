@@ -191,3 +191,9 @@ a:focus-visible {
 .btn-tags:focus-visible {
   background-color: var(--color-accent);
 }
+
+@media (max-width: 600px) {
+  article {
+    padding: var(--spacing-md) var(--spacing-md);
+  }
+}
