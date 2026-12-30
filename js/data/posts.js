@@ -40,6 +40,12 @@ const posts = [
         tags: ["updates"],
         timedate: "Tuesday, December 29, 2026 | 14:13:15",
       },
+      {
+        title: "Buttons and posts style",
+        note: "Tags buttons are now styled, also the post containers have what I find now as a more appealling color to the aesthetic I'm looking for. I changed some of the `hn` titles style too. I still need to check mobile screen sizes for margins and paddings, and some styling.",
+        tags: ["updates"],
+        timedate: "Wednesday, December 30, 2026 | 11:41:40",
+      },
     ],
   },
 ];
