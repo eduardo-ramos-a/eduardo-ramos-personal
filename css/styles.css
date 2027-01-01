@@ -4,10 +4,12 @@
   --icon-size: 40px;
   --color-desktop: #c0c0e4;
   --color-secondary: #d8cbab;
+  --color-third: #fcefcf;
   --color-window: #dddddd;
   --color-border: #000;
   --color-text: #2b2b3a;
   --color-accent: #8fd3c7;
+  --color-title: #4b4b82;
   --color-icon: #211f1f;
 
   --spacing-xs: 2px;
@@ -47,14 +49,14 @@ h1 {
     #999 1px 4px
   );
   text-align: center;
-  margin: -12px -12px 12px;
+  margin: auto;
   border-bottom: 1px solid var(--color-border);
   padding: 10px;
 }
 
 h2 {
   text-align: center;
-  margin: -12px -12px 12px;
+  margin: auto;
 }
 
 h3 {
@@ -64,14 +66,14 @@ h3 {
 
 h4 {
   font-size: 30px;
-  margin: -12px -12px 12px;
+  margin: auto;
   padding: 20px 10px 5px 20px;
 }
 
 h5 {
   font-size: 30px;
   text-align: center;
-  margin: -12px -12px 12px;
+  margin: auto;
 }
 
 a {
@@ -109,8 +111,15 @@ a:focus-visible {
 }
 
 .post-title {
+  background-color: var(--color-title);
+  color: var(--color-third);
   text-align: center;
-  margin: -12px -12px 12px;
+  margin: auto;
+  margin-bottom: var(--spacing-sm);
+  padding: var(--spacing-sm);
+  border-radius: var(--spacing-sm);
+  box-shadow: 2px 2px 0 var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .posts-grid {
@@ -127,7 +136,7 @@ a:focus-visible {
   text-align: justify;
   margin-bottom: auto;
   padding: 18px;
-  background-color: var(--color-secondary);
+  background-color: var(--color-third);
   border: 1px solid var(--color-border);
   box-shadow: 2px 2px 0 var(--color-border);
   line-height: 30px;
@@ -190,6 +199,12 @@ a:focus-visible {
 .btn-tags:hover,
 .btn-tags:focus-visible {
   background-color: var(--color-accent);
+}
+
+.support-image {
+  display: grid;
+  width: 75%;
+  margin: auto;
 }
 
 @media (max-width: 600px) {
